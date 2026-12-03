@@ -32,8 +32,9 @@ Playwright-Python-Automation/
 │   └── test_cart.py
 ├── conftest.py
 ├── pytest.ini
-├── requirements.txt
-└── .github/workflows/tests.yml
+└── requirements.txt
+
+.github/workflows/playwright-ui-tests.yml
 ```
 
 ## Run locally
@@ -60,7 +61,7 @@ pytest --headed
 These are public demo credentials for SauceDemo, not personal credentials.
 
 ## Test reports
-Pytest prints the test summary in the terminal. CI runs are available in the repository's **Actions** tab after the workflow is pushed and executed.
+Pytest prints the test summary in the terminal. The GitHub Actions workflow runs the suite on pushes, pull requests and manual dispatch. Check the repository's **Actions** tab for the actual run result.
 
 ## Notes
 This is a portfolio practice project against a public demo site. Test results should be described as verified only after a local or GitHub Actions run completes successfully.
