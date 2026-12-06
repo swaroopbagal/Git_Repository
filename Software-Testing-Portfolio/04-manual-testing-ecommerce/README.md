@@ -1,69 +1,92 @@
-# Manual Testing – E-commerce Test Documentation
+# E-Commerce Manual Testing | QA Test Documentation
 
-## Project overview
-A sample manual testing portfolio project for an e-commerce website. The scope covers account login, product search, product details, cart, checkout, order confirmation, and logout.
+A structured manual QA case study for an online shopping workflow using the public [SauceDemo](https://www.saucedemo.com/) training application. This project demonstrates test planning, scenario identification, detailed test-case design, execution tracking and defect documentation.
 
-**Application under test:** https://www.saucedemo.com/ (public demo application)  
-**Testing type:** Manual functional testing  
-**Test design:** Positive, negative, boundary, UI, smoke, and regression scenarios  
-**Status:** Test documentation prepared. Execute the cases on the demo application and record actual results before presenting them as executed.
+<p>
+<img src="https://img.shields.io/badge/Manual%20QA-Functional%20Testing-34495E" alt="Manual QA"/>
+<img src="https://img.shields.io/badge/Test%20Design-Positive%20%7C%20Negative-2D9CDB" alt="Test design"/>
+<img src="https://img.shields.io/badge/Documentation-Execution%20%26%20Defects-6C5CE7" alt="Documentation"/>
+</p>
 
-## Scope
-- Login and logout
-- Product listing, sorting, and product details
-- Add/remove items in cart
-- Cart quantity and price display
-- Checkout information validation
-- Order overview and confirmation
-- Basic UI and navigation checks
+## Project objective
 
-## Test environment
+Create clear, traceable and repeatable test documentation for a customer's e-commerce journey—from authentication and product discovery through cart management and checkout.
+
+## Application and environment
+
 | Item | Details |
 |---|---|
-| Application | SauceDemo |
-| Browser | Chrome (record exact version when executing) |
-| OS | Windows 10/11 (record exact version) |
+| Application | SauceDemo public training application |
+| URL | https://www.saucedemo.com/ |
 | Test type | Manual functional testing |
-| Test data | Demo account documented on the application / instructor-provided credentials |
+| Browser | Chrome (record exact version during execution) |
+| Operating system | Record actual OS/version during execution |
+| Test data | Public demo credentials and synthetic checkout data |
 
-## Entry criteria
-- Application is reachable.
-- Test environment and test account are available.
-- Required features are deployed.
+Use only the public demo application and its permitted training data. Never enter real personal or payment information.
 
-## Exit criteria
-- All planned test cases have an execution status.
-- Critical/high defects are reported and retested.
-- Test summary is reviewed.
+## Scope and coverage
+
+- Login and logout validation
+- Product listing, sorting and product details
+- Add/remove products from cart
+- Cart item name, quantity and price checks
+- Checkout mandatory-field validation
+- Order overview and total calculation
+- Order confirmation and post-logout navigation
+
+## Test design approach
+
+The scenarios are designed to cover positive, negative, boundary, UI, smoke and regression checks. Each detailed case includes an identifier, scenario, steps, test data, expected result and priority.
 
 ## Test scenarios
-| Scenario ID | Scenario |
+
+| Scenario ID | Coverage |
 |---|---|
-| TS-01 | Verify login with valid credentials |
-| TS-02 | Verify login validation for invalid/blank credentials |
-| TS-03 | Verify product listing and product details |
-| TS-04 | Verify product sorting |
-| TS-05 | Verify adding and removing products from cart |
-| TS-06 | Verify cart item name, quantity, and price |
-| TS-07 | Verify checkout mandatory-field validation |
-| TS-08 | Verify order overview and total calculation |
-| TS-09 | Verify successful order placement |
-| TS-10 | Verify logout and access restriction after logout |
+| TS-01 | Login with valid credentials |
+| TS-02 | Invalid and blank login credentials |
+| TS-03 | Product listing and product details |
+| TS-04 | Product sorting |
+| TS-05 | Add and remove products from cart |
+| TS-06 | Cart item details and quantity |
+| TS-07 | Checkout mandatory-field validation |
+| TS-08 | Order overview and total calculation |
+| TS-09 | Successful order placement |
+| TS-10 | Logout and protected-page navigation |
 
-## Detailed test cases
-See [Test Cases](test-cases.md).
+## Project deliverables
 
-## Defect report template
-See [Bug Report Template](bug-report-template.md).
+| Deliverable | What it demonstrates |
+|---|---|
+| [Detailed test cases](test-cases.md) | Test steps, data, expected results and priorities |
+| [Execution tracker](test-execution.md) | Actual result, status, date, evidence and defect reference |
+| [Defect report template](bug-report-template.md) | Reproducible issue documentation |
 
-## Execution tracker
-See [Test Execution](test-execution.md). Do not mark a case Pass/Fail until it has actually been executed. Record evidence and build/browser details.
+## Recommended QA execution workflow
 
-## Deliverables
-- Test scenarios and detailed test cases
-- Test execution tracker
-- Defect report template
-- Evidence screenshots captured during real execution
+1. Confirm the demo application is accessible.
+2. Record the actual browser, operating system and test date.
+3. Execute each test case using the documented steps and data.
+4. Record the observed result and mark Pass, Fail or Blocked as appropriate.
+5. Capture evidence for failures and create a defect only after reproducing the issue.
+6. Retest fixes and perform relevant regression checks.
+7. Prepare a concise test summary.
 
-## Limitations
-This is a practice project against a public demo website, not a production e-commerce system. Do not enter real personal or payment information.
+## Execution readiness
+
+The test documentation is prepared for execution. The tracker uses **Not Run** until a case has been performed and its actual result recorded. This keeps the project evidence accurate and makes it easy for a reviewer to distinguish test design from completed execution.
+
+## Entry and exit criteria
+
+**Entry:** Application reachable, approved demo credentials available, and test environment recorded.
+
+**Exit:** Planned cases have recorded outcomes, critical/high defects are reviewed and retested, and a test summary is prepared.
+
+## Project limitations
+
+This is a portfolio practice project against a public demo website, not a production e-commerce system. Application behavior may change over time. No production users or real payment data are involved.
+
+## Author
+
+**Swaroop Bagal** · MCA Graduate · C-DAC Certified  
+[GitHub](https://github.com/swaroopbagal) · [LinkedIn](https://www.linkedin.com/in/swaroop-bagal/) · [Email](mailto:swaroopbagal06@gmail.com)
