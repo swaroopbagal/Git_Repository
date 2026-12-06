@@ -1,34 +1,41 @@
 # Software Testing Portfolio
 
-A focused collection of manual QA documentation and Python-based API/UI testing exercises.
+A curated QA portfolio featuring manual test design, browser automation, REST API validation and database testing. Each project includes a clear scope, tools, setup or review guidance, and an explanation of what the work demonstrates.
 
-## Featured work
+## Featured QA projects
 
-| Project | Focus | Tools | Project link |
+| Project | Focus | Tools | Repository |
 |---|---|---|---|
-| Manual E-commerce Testing | Scenarios, detailed test cases, execution tracking and defect template | Manual testing, test design | [Open documentation](04-manual-testing-ecommerce/) |
-| API Testing Exercise | GET/POST/PUT/DELETE requests, status-code and response validation | Python, Requests, PyTest | [Open API project](02-api-testing/) |
-| UI Automation Exercise | Browser-based checks for a demo shopping application | Python, Selenium, PyTest | [Open UI project](03-ui-automation/) |
+| E-Commerce Manual Testing | Scenarios, detailed test cases, execution tracking and defect documentation | Manual QA | [Documentation](04-manual-testing-ecommerce/) |
+| Banking Application Manual QA | Login, beneficiary, transfer, history, RTM and defect documentation | Manual QA, RTM | [Open project](https://github.com/swaroopbagal/banking-app-manual-testing) |
+| Selenium Python UI Automation | Login, product and cart browser checks | Python, Selenium, PyTest | [Open project](https://github.com/swaroopbagal/selenium-python-automation) |
+| Selenium Automation Framework | POM, CSV test data, fixtures, logs and screenshots | Python, Selenium, PyTest | [Open project](https://github.com/swaroopbagal/selenium-automation-framework) |
+| E-Commerce End-to-End Testing | Shopping journey and checkout validation | Python, Selenium, PyTest | [Open project](https://github.com/swaroopbagal/ecommerce-end-to-end-testing) |
+| REST API Automation | HTTP methods, status codes and JSON response assertions | Python, Requests, PyTest | [Open project](https://github.com/swaroopbagal/api-automation-testing) |
+| E-Commerce Database Testing | Schema, relationships, data integrity and business-rule checks | MySQL, SQL | [Open project](https://github.com/swaroopbagal/sql-database-testing-) |
 
-## Dedicated repositories
+## QA capabilities demonstrated
 
-These standalone repositories contain the more complete automation examples:
+- **Test design:** positive, negative, boundary, functional and regression scenarios
+- **Test documentation:** test cases, preconditions, expected results, execution tracking and RTM
+- **Defect management:** reproducible steps, expected vs actual results, severity and priority
+- **UI automation:** Selenium WebDriver, PyTest, Page Object Model and explicit waits
+- **API testing:** REST methods, response codes, JSON validation and negative checks
+- **Database testing:** SQL queries, joins, constraints and data consistency checks
+- **Workflow:** Git, GitHub and GitHub Actions
 
-- [Selenium Python UI Automation](https://github.com/swaroopbagal/selenium-python-automation) — Page Object Model, reusable page classes, UI checks and GitHub Actions.
-- [REST API Automation](https://github.com/swaroopbagal/api-automation-testing) — REST method checks, JSON validation, negative testing and GitHub Actions.
-- [Banking Application Manual Testing](https://github.com/swaroopbagal/banking-app-manual-testing) — banking test scenarios, test case sheet, requirements traceability and defect documentation.
+## How to review the portfolio
 
-## What to look for
+1. Start with the project README to understand the scope and application under test.
+2. Review test scenarios and detailed test cases.
+3. Follow the setup instructions before running an automation suite.
+4. For manual projects, execute the cases in an authorised demo environment and record actual results.
+5. Review logs, reports and evidence from the current test run.
+6. Report only reproducible defects and label illustrative examples clearly.
 
-- Test scenarios describe **what** needs to be verified.
-- Test cases describe **how** to verify it, including steps, test data and expected results.
-- Execution records capture the actual result and evidence from a real test run.
-- Defect reports document a reproducible difference between expected and actual behaviour.
-- Automation scripts turn repeatable checks into executable tests.
+## Test execution integrity
 
-## Important: honest execution status
-
-The e-commerce manual test tracker begins with all cases marked **Not Run**. Execute the cases against the demo application and update the tracker before claiming a pass/fail result. The API and UI exercises are practice projects; consult their individual READMEs for setup and execution instructions.
+Test design, test execution and test results are separate activities. A prepared test case is not automatically a Pass or Fail. Manual cases remain **Not Run** until executed. Automation results should be confirmed from the latest local or CI run; historical results are not a guarantee of future execution.
 
 ## Author
 
